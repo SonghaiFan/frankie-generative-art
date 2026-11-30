@@ -2,17 +2,19 @@
 
 <p align="center"><b>Explore visual styles, choose what resonates, and turn those choices into interactive P5.js artwork.</b></p>
 
-<p align="center"><a href="https://songhaifan.github.io/frankie-generative-art/">Introduction</a> · <a href="https://p5-generative-art-archive.vercel.app">Open app</a> · <a href="docs/guide.md">Guide</a> · <a href="README.zh-CN.md">中文</a></p>
+<p align="center">探索视觉风格，选择打动你的作品，再把这些选择转化为可交互的 P5.js 艺术。</p>
+
+<p align="center"><a href="https://songhaifan.github.io/frankie-generative-art/">Introduction / 项目介绍</a> · <a href="https://p5-generative-art-archive.vercel.app">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 使用指南</a></p>
 
 <p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Generative Art Gallery — actual application interface"></p>
 
-## What it does
+## What it does / 可以做什么
 
-- Browse the style archive and try its live visual previews.
-- Choose aesthetic anchors for AI-assisted analysis and synthesis.
-- Preview generated work and export a standalone HTML artwork.
+- Browse the style archive and try its live visual previews.<br>浏览风格档案，体验实时视觉预览。
+- Choose aesthetic anchors for AI-assisted analysis and synthesis.<br>选择审美锚点，进行 AI 辅助分析与融合。
+- Preview generated work and export a standalone HTML artwork.<br>预览生成作品，并导出独立 HTML 文件。
 
-## Run locally
+## Run locally / 本地运行
 
 ```sh
 npm ci
@@ -21,21 +23,27 @@ npm run dev
 
 Open the URL printed by Vite. Online AI analysis and generation use the server-side `OPENAI_API_KEY` on Vercel; local development reads it from `.env.local`.
 
-## Before you start
+打开 Vite 输出的地址。线上 AI 分析与生成使用 Vercel 服务端的 `OPENAI_API_KEY`；本地开发时在 `.env.local` 中配置。
+
+## Before you start / 开始之前
 
 The archive includes existing interactive examples. AI analysis and all three artwork modes use OpenAI through the same-origin `/api/art` endpoint. The key remains on the server. The detailed guide retains the English and Chinese descriptions and setup notes.
 
-## For developers
+档案中包含现成的交互示例。AI 分析与三种作品生成模式通过同源 `/api/art` 接口调用 OpenAI，key 仅保存在服务端。详细指南保留了中英文介绍和配置说明。
+
+## For developers / 开发说明
 
 ```sh
 npm run build
 ```
 
-[AI setup](docs/ai-service.md) · [Project guide](docs/guide.md) · [Artwork](docs/readme/README.md)
+[AI setup / AI 配置](docs/ai-service.md) · [Project guide / 项目指南](docs/guide.md) · [Artwork / 视觉素材](docs/readme/README.md)
 
-## License
+## License / 许可
 
 Original code is available under the [MIT license](LICENSE). Some assets keep their own licences; see [third-party notices](THIRD_PARTY_NOTICES.md).
+
+原创代码采用 [MIT 许可](LICENSE)。部分素材保留各自的许可，见[第三方声明](THIRD_PARTY_NOTICES.md)。
 
 ---
 
