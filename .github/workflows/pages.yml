@@ -4,7 +4,7 @@ on:
     - cron: '39 6 * * *'
   push:
     branches: [simple]
-    paths: ['.github/brand/**', 'public/**', 'client/public/**', 'site/**', 'visual_styles/**', 'docs/readme/banner.png', 'README.md', 'README.zh-CN.md', 'docs/readme/assets/**', '.github/workflows/pages.yml']
+    paths: ['.github/brand/**', 'public/**', 'client/public/**', 'site/**', 'visual_styles/**', 'docs/readme/banner.png', 'README.md', 'docs/readme/assets/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
