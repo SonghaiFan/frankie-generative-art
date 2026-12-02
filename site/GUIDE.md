@@ -48,3 +48,21 @@ Open both `/` and `/zh/`, desktop and phone width. Choose all three examples, re
 ## Publish / 发布
 
 Push reviewed intro files to branch `simple`. `.github/workflows/pages.yml` builds only `_site` and publishes GitHub Pages. Its path filter includes `site/**`, `visual_styles/**`, banner and shared assets, so source metadata edits rebuild the small example. Vercel remains the app destination. Do not include unrelated app work, lockfiles or environment files. / 审核后推送到 `simple`，Pages 工作流只构建介绍页；不要包含其他修改。
+
+## Current editorial companion, 2026-12-02
+
+`landing.py` replaces the earlier UI-led introduction with a bilingual, sourced editorial companion. It displays exactly one genuine App capture at the opening, then essays about the catalogue's visual vocabulary, p5.js/creative coding and the actual metadata-to-HTML pipeline. `RESEARCH.md` records confirmed claims, source links, editorial inferences and unknowns. `DESIGN.md` explains the current composition.
+
+- `landing.css` owns reading measure, whitespace, responsive typography, diagram notation and system light/dark tokens.
+- Rendered pages contain no JavaScript, selection controls, recorded walkthroughs or screenshot galleries. `demo.js`, `recording.js` and earlier captures remain in source as historical assets, but are not loaded by the current landing.
+- The sole content image is `site/assets/selection-2026-12-02.png`, copied to `media/selection-recorded.png`.
+- Catalogue size is counted from unique source IDs at build time, so the visible entry count follows the owning catalogue.
+- Original route and useful anchors remain: `#screens`, `#anchors`, `#process`, `#use`, `#start`; the p5 chapter adds `#code`.
+- Verify the cultural claims against the cited museum sources, and actual behavior against `App.tsx`, `services/openaiService.ts`, `api/art.js` and `components/P5Renderer.tsx`.
+- Export means a portable HTML document with external CDN libraries/fonts, not a self-contained offline bundle. The App requests three variants; failures can lead to a labelled fallback instead.
+
+The approved branding, metadata, EN/中文 routes and standalone build entry remain. The default page no longer asks visitors to re-experience App controls before opening the App.
+
+### Preserved high-density study exporter
+
+`site/assets/constructivism-hires.png` and `site/capture/` are retained for provenance and future artwork use. They are not shown by the current editorial page. The exporter executes the existing Constructivism function offline and replays its primitive commands at4× density; it does not need a browser, model or device. See its source hash/operation log in `site/capture/constructivism-commands.json`.
