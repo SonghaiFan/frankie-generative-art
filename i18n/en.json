@@ -8,6 +8,7 @@
   "hero": {
     "systemReady": "SYSTEM READY",
     "title": "P5 Generative Digital Art Archive",
+    "author": "Made by Songhai Fan",
     "manifestLabel": "ARCHIVE_MANIFESTO",
     "manifestText": "Explore the diversity of art styles through your choices. Let us transform your aesthetic preferences into a unique visual language.",
     "coreLabel": "CORE"
