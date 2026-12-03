@@ -315,7 +315,7 @@ const App: React.FC = () => {
         )}
       </AnimatePresence>
 
-      <div style={{ position: "absolute", bottom: 12, right: 20, zIndex: 30, color: "#b0b0b0" }}><a href="https://github.com/SonghaiFan" aria-label="Made by Songhai Fan" style={{ display: "inline-flex", alignItems: "center", padding: "6px", color: "inherit",  }}><span aria-hidden="true" style={{ display: "block", width: 76, height: 26, backgroundColor: "currentColor", mask: "url(/frankie-signature.svg) center / contain no-repeat", WebkitMask: "url(/frankie-signature.svg) center / contain no-repeat" }} /></a></div>
+      <div style={{ position: "absolute", bottom: 12, right: 20, zIndex: 30, color: "#b0b0b0" }}><a href="https://github.com/SonghaiFan" style={{ fontSize: 13, letterSpacing: "normal", textTransform: "none", whiteSpace: "nowrap", padding: "4px", color: "#e5e5e5" }}>songhai fan/范松海</a></div>
     </main>
   );
 };
