@@ -4,7 +4,7 @@
 
 <p align="center">探索视觉风格，选择打动你的作品，再把这些选择转化为可交互的 P5.js 艺术。</p>
 
-<p align="center"><a href="https://songhaifan.github.io/frankie-generative-art/">Introduction / 项目介绍</a> · <a href="https://p5-generative-art-archive.vercel.app">Open app / 打开应用</a> · <a href="https://github.com/SonghaiFan/frankie-generative-art/issues">Issues</a></p>
+<p align="center"><a href="https://p5-generative-art-archive.vercel.app">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 指南</a> · <a href="https://github.com/SonghaiFan/frankie-generative-art/issues">Issues</a></p>
 
 <p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Generative Art Gallery — actual application interface"></p>
 
@@ -25,6 +25,14 @@ npm run dev
 Environment variables from `.env.example`: `OPENAI_API_KEY` (required for `/api/art`) and `OPENAI_MODEL` (defaults to `gpt-4.1-mini`). Vite runs at `http://127.0.0.1:3000` with local `/api/art` middleware.
 
 `.env.example` 中的环境变量：`OPENAI_API_KEY`（`/api/art` 所需）与 `OPENAI_MODEL`（默认 `gpt-4.1-mini`）。Vite 默认运行于 `http://127.0.0.1:3000` 并挂载本地 `/api/art` 中间件。
+
+## From a style to a sketch / 从风格到画布
+
+Browse programmed p5.js sketches across eight catalogue modules, including ink wash, Color Field and Glitch. Select the references that interest you. Their names and tags give the generator a starting point for your own interactive sketch.
+
+内置作品以 p5.js 在浏览器中绘制，打开预览即可观察线条、色彩与运动。选好风格后，生成服务会把选中的参考转成创作提示，再请求新作品的代码。
+
+[Style catalogue / 风格目录](visual_styles/index.ts) · [Generation service / 生成服务](docs/ai-service.md)
 
 ## Architecture & Structure / 技术栈与目录结构
 
