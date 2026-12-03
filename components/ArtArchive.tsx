@@ -86,7 +86,8 @@ const ArtArchive: React.FC<ArtArchiveProps> = ({ cards, onSelectionComplete }) =
                   <span className="w-1 h-1 bg-white/20" />
                   {t('hero.manifestLabel')}
                 </div>
-                "{t('hero.manifestText')}"
+                “{t('hero.manifestText')}”{" "}
+                <span className="whitespace-nowrap text-white/75">— <a href="https://github.com/SonghaiFan" className="hover:underline">{t('hero.author')}</a></span>
               </div>
             </div>
           </div>
