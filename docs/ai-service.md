@@ -14,7 +14,6 @@ AI is available online through the app's same-origin API. Browser visitors do no
 ```sh
 npm run test:ai
 npm run build
-python3 site/build.py
 ```
 
 Do not commit `.env.local`, change the model from browser input, or forward arbitrary upstream URLs or API parameters. Existing Gemini environment variables are unused by this integration. / 勿提交环境文件、从浏览器指定模型或代理任意上游地址；原 Gemini 环境变量不再使用。

@@ -25,6 +25,5 @@ dist-ssr
 .env.local
 
 # Standalone introduction build
-/_site/
 
 !.env.example
