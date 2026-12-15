@@ -6,7 +6,28 @@
 
 <p align="center"><a href="https://generative-art.songhai.site">Open app / 打开应用</a> · <a href="docs/guide.md">Guide / 指南</a> · <a href="https://github.com/SonghaiFan/frankie-generative-art/issues">Issues</a></p>
 
-<p align="center"><img src="docs/readme/assets/current-mobile.png" width="320" alt="Frankie Generative Art Gallery — actual application interface"></p>
+<p align="center"><img src="docs/readme/assets/demo.gif" width="760" alt="Frankie Generative Art Gallery — live style archive and p5.js sketch demo"></p>
+
+## From a style to a sketch / 从风格到画布
+
+Every tile in the archive is a live p5.js sketch across curated visual movements (ink wash, Constructivism, Color Field, Glitch, and more):
+
+档案里的每一格都是一段在浏览器中实时运转的 p5.js 动态作品，涵盖多种艺术流派与视觉风格：
+
+- **Pick 1–3 style anchors / 挑选 1–3 个视觉锚点**：Hover through the catalogue to preview lines, color, and motion, then select up to three references that resonate. / 悬停预览线条、色彩与动态，选出一至三个最打动你的风格参考。
+- **Reflect on the mix / 回应审美原型与追问**：The server-side generator turns your chosen styles into a poetic aesthetic archetype and a short creative prompt. / 服务端根据所选风格给出诗意审美原型与简短创作追问。
+- **Generate three interactive artworks / 一次生成三幅可交互作品**：Turn your response into **pure generative**, **camera-reactive**, and **audio-reactive** p5.js sketches ready to interact with or download. / 将你的回应转化为**纯生成**、**镜头互动**与**声音互动**三幅动态画作，可实时交互并下载保存。
+
+### Screenshots / 界面截图
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/readme/assets/archive-current.png" alt="Visual style archive grid with live p5.js tiles"><br>Style archive / 风格档案网格</td>
+    <td width="50%"><img src="docs/readme/assets/selection-current.png" alt="Three selected visual style anchors with live previews"><br>Selected anchors / 已选动态锚点</td>
+  </tr>
+</table>
+
+[Style catalogue / 风格目录](visual_styles/index.ts) · [Generation service / 生成服务](docs/ai-service.md)
 
 ## Quick Start / 本地运行
 
@@ -25,25 +46,6 @@ npm run dev
 Environment variables from `.env.example`: `OPENAI_API_KEY` (required for `/api/art`) and `OPENAI_MODEL` (defaults to `gpt-4.1-mini`). Vite runs at `http://127.0.0.1:3000` with local `/api/art` middleware.
 
 `.env.example` 中的环境变量：`OPENAI_API_KEY`（`/api/art` 所需）与 `OPENAI_MODEL`（默认 `gpt-4.1-mini`）。Vite 默认运行于 `http://127.0.0.1:3000` 并挂载本地 `/api/art` 中间件。
-
-## From a style to a sketch / 从风格到画布
-
-Every tile in the archive is a live p5.js sketch across curated visual movements (ink wash, Constructivism, Color Field, Glitch, and more):
-
-档案里的每一格都是一段在浏览器中实时运转的 p5.js 动态作品，涵盖多种艺术流派与视觉风格：
-
-- **Pick 1–3 style anchors / 挑选 1–3 个视觉锚点**：Hover through the catalogue to preview lines, color, and motion, then select up to three references that resonate. / 悬停预览线条、色彩与动态，选出一至三个最打动你的风格参考。
-- **Reflect on the mix / 回应审美原型与追问**：The server-side generator turns your chosen styles into a poetic aesthetic archetype and a short creative prompt. / 服务端根据所选风格给出诗意审美原型与简短创作追问。
-- **Generate three interactive artworks / 一次生成三幅可交互作品**：Turn your response into **pure generative**, **camera-reactive**, and **audio-reactive** p5.js sketches ready to interact with or download. / 将你的回应转化为**纯生成**、**镜头互动**与**声音互动**三幅动态画作，可实时交互并下载保存。
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/readme/assets/archive-current.png" alt="Visual style archive grid with live p5.js tiles / 视觉风格档案网格"></td>
-    <td width="50%"><img src="docs/readme/assets/selection-current.png" alt="Three selected visual style anchors with live previews / 已选中的三个动态风格锚点"></td>
-  </tr>
-</table>
-
-[Style catalogue / 风格目录](visual_styles/index.ts) · [Generation service / 生成服务](docs/ai-service.md)
 
 ## Architecture & Structure / 技术栈与目录结构
 

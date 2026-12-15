@@ -117,4 +117,3 @@ Set `OPENAI_API_KEY` in a local `.env.local` for AI analysis and generation. Ope
 npm run build
 ```
 
-Banner sources and update instructions: [README artwork](readme/README.md).
